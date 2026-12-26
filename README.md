@@ -21,6 +21,17 @@ That question shaped **ABENA** (Adaptive Blending, Engineering & Note Analytics)
 
 These public demos use fictional records. The production code, client records and fragrance formulas stay private.
 
+## One bottle, four ways to evaluate my work
+
+A packing request times out. The operator taps again. What should happen to the last cap on the shelf?
+
+| Start here | What you can inspect |
+|---|---|
+| [Product management](https://github.com/adiva-ctrl/product-management-portfolio) | My delivery roadmap, a proposed pilot and the criteria for stopping it |
+| [System design](https://github.com/adiva-ctrl/abena-architecture) | How a guest’s approval survives edits and how I would handle retries |
+| [Software engineering](https://github.com/adiva-ctrl/inventory-integrity-demo) | Run a Python and SQLite simulation of two stations competing for one cap |
+| [Quality engineering](https://github.com/adiva-ctrl/qa-engineering-lab) | Catch a stock deduction assigned to the wrong order even when the totals match |
+
 ## How I work
 
 **Engineering** · I use React and TypeScript for guest and staff interfaces, Node.js and tRPC for APIs, and Drizzle ORM with MySQL to connect materials, formulas, orders and fulfillment.
@@ -28,3 +39,4 @@ These public demos use fictional records. The production code, client records an
 **Quality** · At JPMorgan Chase, I wrote 900 manual test cases and led execution for a data center migration. I also built a [Jira workflow](https://amberrose.online/portfolio/#chase) that turned user stories into acceptance tests and saved six hours of preparation each week.
 
 **Product** · At [Beeleu](https://amberrose.online/portfolio/#beeleu), a business I owned, I used customer feedback and sales data to prioritize an e-commerce redesign that doubled online revenue in 12 months.
+
